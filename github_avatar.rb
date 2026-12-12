@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 require 'chunky_png'
 require 'digest'
 require 'securerandom'
