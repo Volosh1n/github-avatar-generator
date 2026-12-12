@@ -1,8 +1,8 @@
 require 'chunky_png'
 
 class GithubAvatar
-  def self.create(*args)
-    new(*args).call
+  def self.create(...)
+    new(...).call
   end
 
   attr_reader :height, :width
@@ -48,7 +48,7 @@ class GithubAvatar
   end
 
   def figure_color
-    @figure_color ||= ChunkyPNG::Color.rgb(rand(0..255), rand(0..255), rand(0..255))
+    @figure_color ||= ChunkyPNG::Color.from_hsl(rand(0...360), rand(0.45..0.75), rand(0.30..0.45))
   end
 
   def png
@@ -57,11 +57,11 @@ class GithubAvatar
 
   def nodes
     [
-      (30..102),
-      (102..174),
-      (174..246),
-      (246..318),
-      (318..390)
+      (30...102),
+      (102...174),
+      (174...246),
+      (246...318),
+      (318...390)
     ]
   end
 
@@ -76,6 +76,6 @@ class GithubAvatar
   end
 
   def png_with_demanded_size
-    png.resize(height, width)
+    png.resize(width, height)
   end
 end
