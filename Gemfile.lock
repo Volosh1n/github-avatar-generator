@@ -93,7 +93,7 @@ CHECKSUMS
   unicode-emoji (4.3.0) sha256=11c02fa73290378c066bb0562cd4c87d8e1b706fbbe0059ca12746a4244de8ce
 
 RUBY VERSION
-  ruby 4.0.1
+  ruby 4.0.10
 
 BUNDLED WITH
   4.0.4
